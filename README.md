@@ -15,7 +15,7 @@ It provides tools for organizing, tracking, and improving follow-up processes in
 ---
 
 ## 🚀 second Release
-this is improved release with fixed bugs and better UI - Version: 1.1v
+this is improved release with fixed bugs, new system and better UI - Version: 2.0v
 
 ---
 
